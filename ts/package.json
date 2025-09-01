@@ -1,0 +1,23 @@
+{
+  "name": "macbook-status-monitor",
+  "version": "1.0.0",
+  "description": "A TypeScript-based system monitoring tool for MacBook",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node main.ts",
+    "watch": "tsc --watch"
+  },
+  "keywords": ["macbook", "monitoring", "temperature", "fan", "system"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
